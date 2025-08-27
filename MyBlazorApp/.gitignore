@@ -1,0 +1,81 @@
+#build results
+bin/
+obj/
+out/
+
+#user-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+#visual studio files
+.vs/
+.vscode/
+*.code-workspace
+
+#build outputs
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+#net core
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+#nuget
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+*.nuget.props
+*.nuget.targets
+
+#web publish output
+*.[Pp]ublish.xml
+*.azurePubxml
+*.pubxml
+*.publishproj
+
+#microsoft azure web app publish settings
+PublishProfiles/
+
+#os files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+#temporary files
+*.tmp
+*.temp
+*.log
+*.cache
+
+#node.js (if using npm/webpack)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+#environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+#blazor specific
+wwwroot/service-worker-assets.js
